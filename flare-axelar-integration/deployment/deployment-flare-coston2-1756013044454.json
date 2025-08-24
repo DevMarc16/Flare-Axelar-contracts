@@ -1,0 +1,21 @@
+{
+  "network": "flare-coston2",
+  "chainId": 114,
+  "deployedAt": "2025-08-24T05:24:04.454Z",
+  "deployer": "0x478005Fad1B0937B7eC5604b66A33E20F0411D1B",
+  "contracts": {
+    "AxelarAuthWeighted": "0xd3c04478950ab1B4AB2969f8184a13c21A7b2f58",
+    "TokenDeployer": "0x17f2Ac3E21b4bE6D9f6C5053f1B05b65001Cc7e3",
+    "AxelarGateway": "0x87eE1daFCb6F9F4BDbe8b28e387b0b9a5764feF2",
+    "AxelarGasService": "0x36ab040c5D3CdB64B679c4F0596588Dc203379dB"
+  },
+  "configuration": {
+    "operators": [
+      "0x478005Fad1B0937B7eC5604b66A33E20F0411D1B"
+    ],
+    "weights": [
+      100
+    ],
+    "threshold": 100
+  }
+}

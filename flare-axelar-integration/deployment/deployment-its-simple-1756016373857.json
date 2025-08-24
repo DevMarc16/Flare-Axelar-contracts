@@ -1,0 +1,15 @@
+{
+  "network": "flare-coston2",
+  "chainId": 114,
+  "axelarId": "flare-coston2",
+  "deployedAt": "2025-08-24T06:19:33.857Z",
+  "deployer": "0x478005Fad1B0937B7eC5604b66A33E20F0411D1B",
+  "contracts": {
+    "InterchainTokenService": "0x132B25559E111A1BE8576b472844B0DAe09ff7b9"
+  },
+  "dependencies": {
+    "AxelarGateway": "0x87eE1daFCb6F9F4BDbe8b28e387b0b9a5764feF2",
+    "AxelarGasService": "0x36ab040c5D3CdB64B679c4F0596588Dc203379dB"
+  },
+  "note": "Simplified ITS deployment for integration form. Full ITS requires complete deployment."
+}

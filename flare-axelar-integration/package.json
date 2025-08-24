@@ -1,0 +1,46 @@
+{
+  "name": "flare-axelar-integration",
+  "version": "1.0.0",
+  "description": "Flare Coston 2 integration with Axelar Network via Amplifier",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm install && npm run compile",
+    "compile": "npx hardhat compile",
+    "deploy:flare": "npx hardhat run deployment/deploy-gateway-flare.js --network flare-coston2",
+    "relayer:start": "node relayer/flare-relayer.js",
+    "relayer:dev": "nodemon relayer/flare-relayer.js",
+    "test": "npx hardhat test",
+    "verify": "npx hardhat verify",
+    "amplifier:deploy": "bash scripts/deploy-amplifier-contracts.sh",
+    "deploy:its": "hardhat run deployment/deploy-its-flare.js --network flare-coston2",
+    "deploy:its-simple": "hardhat run deployment/deploy-its-simple.js --network flare-coston2"
+  },
+  "keywords": [
+    "flare",
+    "axelar",
+    "cross-chain",
+    "interoperability",
+    "amplifier"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@axelar-network/axelar-gmp-sdk-solidity": "^5.10.0",
+    "@axelar-network/interchain-token-service": "^2.2.0",
+    "@cosmjs/cosmwasm-stargate": "^0.32.0",
+    "@cosmjs/proto-signing": "^0.32.0",
+    "@cosmjs/stargate": "^0.32.0",
+    "@openzeppelin/contracts": "^4.9.3",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.14.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "chai": "^4.3.10",
+    "hardhat": "^2.22.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "nodemon": "^3.0.1",
+    "solidity-coverage": "^0.8.5"
+  }
+}

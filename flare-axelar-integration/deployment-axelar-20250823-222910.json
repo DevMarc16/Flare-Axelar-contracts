@@ -1,0 +1,17 @@
+{
+  "network": "devnet-amplifier",
+  "chain": "flare-coston2",
+  "timestamp": "2025-08-24T05:29:10Z",
+  "deployer": "axelar1plahe007rzymws8lrvncfakyaq0kz3mk6mvz4s",
+  "contracts": {
+    "flare_gateway": "0x87eE1daFCb6F9F4BDbe8b28e387b0b9a5764feF2",
+    "voting_verifier": "axelar1vyenvsqqpk3nusvlhevu6fg9krrqkns404hwp5p2p7wkedfg8hcqd75rp9",
+    "gateway": "axelar19eqshh3phyf4a4c38h5vv02tz0p8kl77w34zh0y8plq7unkkrmeq60puh0",
+    "multisig_prover": "axelar1rypa6uzyf3pyfsra6mkvrfajyakjgwy0luskryh3jvdnmhxrqy5qy9nq5c"
+  },
+  "code_ids": {
+    "verifier": 854,
+    "gateway": 848,
+    "prover": 855
+  }
+}

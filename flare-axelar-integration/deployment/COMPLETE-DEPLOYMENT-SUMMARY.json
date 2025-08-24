@@ -1,0 +1,102 @@
+{
+  "deployment_info": {
+    "network": "flare-coston2",
+    "chain_id": 114,
+    "axelar_id": "flare-coston2",
+    "deployment_date": "2025-08-24",
+    "deployer": "0x478005Fad1B0937B7eC5604b66A33E20F0411D1B",
+    "status": "complete"
+  },
+  "flare_coston2_contracts": {
+    "ConstAddressDeployer": {
+      "address": "0xbc54BCD87E01c6e104c28202DC2fD6D2597B9031",
+      "deployment_method": "create",
+      "codehash": "0x4b600dff103878d67d7c18acc899e208dda034de5a557b51186739e6e1cffff9"
+    },
+    "Create3Deployer": {
+      "address": "0x5456948bff3105d0109674f018e585542A7b20D4",
+      "deployment_method": "create2",
+      "codehash": "0xf0ad66defbe082df243d4d274e626f557f97579c5c9e19f33d8093d6160808b7",
+      "salt": "Create3Deployer"
+    },
+    "AxelarGateway": {
+      "address": "0x87eE1daFCb6F9F4BDbe8b28e387b0b9a5764feF2",
+      "implementation": "0x5b9af00c09cf1f7fe9c9e3d7d9b67cfE6e0be70d",
+      "auth_module": "0x36ab040c5D3CdB64B679c4F0596588Dc203379dB",
+      "deployment_method": "create"
+    },
+    "AxelarGasService": {
+      "address": "0x1781aFF4c0EdE751B8CE8c8dFc6E3887b375b4E0",
+      "implementation": "0xD382C5cA62E9A1785dCf97B1f060F15a5b004E03",
+      "collector": "0x478005Fad1B0937B7eC5604b66A33E20F0411D1B",
+      "deployment_method": "create2",
+      "salt": "AxelarGasService"
+    },
+    "InterchainTokenService": {
+      "address": "0x132B25559E111A1BE8576b472844B0DAe09ff7b9",
+      "implementation": "0x8A0CA67a1b639c3781c3e3A572DD5c774cDc345A",
+      "deployment_method": "create",
+      "note": "ITS Edge Contract for Amplifier Form"
+    },
+    "InterchainTokenFactory": {
+      "address": "0xf24dE691cAb883138D7C10f7985ED7e77e39f116",
+      "deployment_method": "create"
+    }
+  },
+  "axelar_devnet_amplifier_contracts": {
+    "VotingVerifier": {
+      "address": "axelar1vyenvsqqpk3nusvlhevu6fg9krrqkns404hwp5p2p7wkedfg8hcqd75rp9",
+      "chain": "devnet-amplifier"
+    },
+    "Gateway": {
+      "address": "axelar19eqshh3phyf4a4c38h5vv02tz0p8kl77w34zh0y8plq7unkkrmeq60puh0",
+      "chain": "devnet-amplifier"
+    },
+    "MultisigProver": {
+      "address": "axelar1rypa6uzyf3pyfsra6mkvrfajyakjgwy0luskryh3jvdnmhxrqy5qy9nq5c",
+      "chain": "devnet-amplifier"
+    }
+  },
+  "amplifier_integration_form_data": {
+    "email": "dillondevera12@gmail.com",
+    "message_id_format": "hex_tx_hash_and_event_index",
+    "chain_name": "flare-coston2",
+    "voting_verifier_address": "axelar1vyenvsqqpk3nusvlhevu6fg9krrqkns404hwp5p2p7wkedfg8hcqd75rp9",
+    "gateway_contract_address": "axelar19eqshh3phyf4a4c38h5vv02tz0p8kl77w34zh0y8plq7unkkrmeq60puh0",
+    "multisig_prover_address": "axelar1rypa6uzyf3pyfsra6mkvrfajyakjgwy0luskryh3jvdnmhxrqy5qy9nq5c",
+    "interchain_token_service_edge_address": "0x132B25559E111A1BE8576b472844B0DAe09ff7b9",
+    "source_code_repositories": [
+      "https://github.com/axelarnetwork/axelar-cgp-solidity",
+      "https://github.com/axelarnetwork/axelar-amplifier"
+    ]
+  },
+  "wallet_info": {
+    "deployer_address": "0x478005Fad1B0937B7eC5604b66A33E20F0411D1B",
+    "axelar_wallet_address": "axelar1plahe007rzymws8lrvncfakyaq0kz3mk6mvz4s",
+    "wallet_funded": true,
+    "remaining_balance_c2flr": "~99.5"
+  },
+  "infrastructure_status": {
+    "message_relayer": "deployed_and_running",
+    "cross_chain_messaging": "operational",
+    "amplifier_contracts": "deployed_on_devnet",
+    "chain_config_added": "axelar-contract-deployments/devnet-amplifier.json"
+  },
+  "next_steps": [
+    "Submit Amplifier Chain Integration Form with provided addresses",
+    "Wait for Axelar team approval and whitelisting",
+    "Test cross-chain token transfers once whitelisted",
+    "Monitor relayer and contract operations"
+  ],
+  "explorer_links": {
+    "flare_coston2_explorer": "https://coston2.testnet.flarescan.com",
+    "contracts": {
+      "ConstAddressDeployer": "https://coston2.testnet.flarescan.com/address/0xbc54BCD87E01c6e104c28202DC2fD6D2597B9031",
+      "Create3Deployer": "https://coston2.testnet.flarescan.com/address/0x5456948bff3105d0109674f018e585542A7b20D4",
+      "AxelarGateway": "https://coston2.testnet.flarescan.com/address/0x87eE1daFCb6F9F4BDbe8b28e387b0b9a5764feF2",
+      "AxelarGasService": "https://coston2.testnet.flarescan.com/address/0x1781aFF4c0EdE751B8CE8c8dFc6E3887b375b4E0",
+      "InterchainTokenService": "https://coston2.testnet.flarescan.com/address/0x132B25559E111A1BE8576b472844B0DAe09ff7b9",
+      "InterchainTokenFactory": "https://coston2.testnet.flarescan.com/address/0xf24dE691cAb883138D7C10f7985ED7e77e39f116"
+    }
+  }
+}
